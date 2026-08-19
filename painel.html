@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style_painel.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="dashboard">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="icon-box-admin">
+                    <span class="grid-icon">⊞</span>
+                </div>
+                <div class="header-text">
+                    <h3>Admin</h3>
+                    <p>Gerenciar produtos</p>
+                </div>
+            </div>
+
+            <nav class="menu">
+                <div class="menu-item active">
+                    <span class="icon">📦</span> Produtos
+                </div>
+                <div class="menu-item" id="add-btn">
+                    <span class="icon">＋</span> Adicionar
+                </div>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <header class="content-title">
+                <h1>Produtos</h1>
+                <p id="sub-header">Nenhum produto cadastrado</p>
+            </header>
+
+            <section id="products-container" class="products-list">
